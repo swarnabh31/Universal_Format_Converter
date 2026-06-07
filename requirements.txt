@@ -1,0 +1,21 @@
+# Core
+streamlit>=1.28.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Audio Processing
+pydub>=0.25.1
+
+# Video Processing
+moviepy>=1.0.3
+
+# Text & Document Processing
+pyyaml>=6.0.1
+pdfplumber>=0.10.0
+python-docx>=1.1.0
+fpdf2>=2.7.0
+
+# Optional: Legacy .doc support
+# textract>=1.6.5
+# olefile>=0.47
